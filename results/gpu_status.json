@@ -1,0 +1,92 @@
+{
+  "assessment_ru": "Повторный запуск на NVIDIA GeForce RTX 3050 Laptop GPU. PyTorch 2.15.0+cu132, ONNX Runtime 1.32.0, Torch-TensorRT 2.15.0+cu132, TensorRT 11.4.0.106. Докачаны только оставшиеся байты обоих wheel. После проверки SHA-256 библиотеки установлены в отдельные папки runtime проекта. Проверка загрузчика подтвердила доступность cublasLt64_13.dll и nvinfer_11.dll. Карты провайдеров и тест строгого CUDA-сеанса сохранены в environment_gpu.json. Успешные GPU-комбинации: PyTorch — 28, ONNX Runtime — 28, Torch-TensorRT — 28. Инференс из сохранённых TRT-движков подтверждён для [224, 256, 384, 512]. Пропуски и их причины записаны в таблице измерений и протоколах компиляции.",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "driver": "617.14",
+  "driver_cuda": "13.4",
+  "vram_mib": 4096,
+  "wsl": {
+    "code": 1,
+    "output": "Linux için Windows Alt Sistemi yüklü değil. 'wsl.exe --install' çalıştırarak yükleme işlemi abilirsiniz.\r\r\nDaha fazla bilgi için lütfen şu adresi ziyaret https://aka.ms/wslinstall"
+  },
+  "pytorch_cuda_available": true,
+  "ort_available_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "ort_cuda_probe": {
+    "dll": {
+      "nvcuda.dll": true,
+      "cudart64_13.dll": true,
+      "cublasLt64_13.dll": true,
+      "cudnn64_9.dll": true,
+      "nvinfer_11.dll": true
+    },
+    "onnxruntime": {
+      "version": "1.32.0",
+      "imported": true
+    },
+    "executed": true,
+    "selected_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "torch_tensorrt_import": {
+    "version": "2.15.0+cu132",
+    "imported": true
+  },
+  "download_probes": [
+    {
+      "package": "torch-2.15.0+cu132",
+      "wheel_bytes": 2108273925,
+      "range_requested_bytes": 8388608,
+      "received_bytes": 3325934,
+      "curl_exit": 28,
+      "timeout_seconds": 45
+    },
+    {
+      "package": "tensorrt-cu13-libs-11.4.0.106",
+      "wheel_bytes": 1954140066,
+      "range_requested_bytes": 8388608,
+      "received_bytes": 3627483,
+      "curl_exit": 28,
+      "timeout_seconds": 45
+    }
+  ],
+  "cuda_benchmark_executed": true,
+  "torch_tensorrt_inference_verified": true,
+  "retry_windows": {
+    "driver_cuInit": 0,
+    "driver_cuDeviceGetCount": 0,
+    "driver_visible_devices": 1,
+    "ort_cuda_library_error": "cublasLt64_13.dll not found (Win32 error 126)",
+    "torch_tensorrt_library_error": "nvinfer_11.dll not found",
+    "torch_wheel_observed_bytes": 533379734,
+    "tensorrt_wheel_observed_bytes": 362962672,
+    "windows_compiler_fix": "torch_tensorrt.dynamo.compile + torch_tensorrt.save"
+  },
+  "cuda_success_by_backend": {
+    "pytorch": 28,
+    "onnxruntime": 28,
+    "torch_tensorrt": 28
+  },
+  "trt_verified_resolutions": [
+    224,
+    256,
+    384,
+    512
+  ],
+  "dependency_recovery": {
+    "torch": {
+      "downloaded_bytes": 5283453,
+      "wheel_sha256": "14424b1514fc10a8a2352710234869c9af86a9223b582c3767b7512ec038f979"
+    },
+    "tensorrt_cu13_libs": {
+      "downloaded_bytes": 7554153,
+      "wheel_sha256": "4d6a6e8b644f7f24df686c13809de7935eb3878d2a48cda1c7342c31143d4c16"
+    },
+    "both_verified_and_installed": true,
+    "trt_serialization": "План полностью скомпилированного модуля и имена привязок."
+  }
+}

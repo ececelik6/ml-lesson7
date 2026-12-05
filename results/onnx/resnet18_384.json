@@ -1,0 +1,55 @@
+{
+  "resolution": 384,
+  "dtype": "float32",
+  "opset": 17,
+  "checker_passed": true,
+  "dynamic_batch": true,
+  "checkpoint_sha256": "a9d31ce6d5b874bce65be3568ce3f62e92a13e09138b7942a28cf2f7ba4db09b",
+  "onnx_sha256": "816051909bc60c033724f534fa065a7c27506146c0cd3e06efd688ad8498c39c",
+  "device": "cpu",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "input_source": "real_test_images",
+  "comparisons": [
+    {
+      "batch": 1,
+      "shape": [
+        1,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 2.7418136596679688e-06,
+      "mean_abs_error": 1.3882914799978607e-06,
+      "argmax_agreement": 1.0
+    },
+    {
+      "batch": 2,
+      "shape": [
+        2,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 2.86102294921875e-06,
+      "mean_abs_error": 9.102125773097214e-07,
+      "argmax_agreement": 1.0
+    },
+    {
+      "batch": 4,
+      "shape": [
+        4,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 2.86102294921875e-06,
+      "mean_abs_error": 8.313606372212234e-07,
+      "argmax_agreement": 1.0
+    }
+  ]
+}

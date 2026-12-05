@@ -1,0 +1,40 @@
+{
+  "pytorch": {
+    "ok": true,
+    "device": "cuda:0",
+    "shape": [
+      1,
+      6
+    ]
+  },
+  "onnxruntime": {
+    "ok": true,
+    "providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "shape": [
+      1,
+      6
+    ],
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "passed": true,
+    "max_abs_error": 2.205371856689453e-06,
+    "mean_abs_error": 1.0530153531362885e-06,
+    "argmax_agreement": 1.0
+  },
+  "torch_tensorrt": {
+    "ok": true,
+    "shape": [
+      1,
+      6
+    ],
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "passed": true,
+    "max_abs_error": 2.950429916381836e-06,
+    "mean_abs_error": 1.1567026376724243e-06,
+    "argmax_agreement": 1.0
+  }
+}

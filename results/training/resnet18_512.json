@@ -1,0 +1,120 @@
+{
+  "source": "real",
+  "resolution": 512,
+  "class_to_idx": {
+    "Гароу": 0,
+    "Генос": 1,
+    "Сайтама": 2,
+    "Соник": 3,
+    "Татсумаки": 4,
+    "Фубуки": 5
+  },
+  "counts": {
+    "train": 150,
+    "val": 30,
+    "test": 600
+  },
+  "split_sha256": "fa96281d84f570333a3df9f845c328852220a16d5fe409a28039425bc0637449",
+  "seed": 42,
+  "model": "torchvision.resnet18",
+  "device": "cpu",
+  "precision": "FP32",
+  "epochs": 4,
+  "batch_size": 16,
+  "initial_weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "initial_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "trainable": [
+    "layer4.1",
+    "fc"
+  ],
+  "optimizer": "AdamW",
+  "learning_rates": {
+    "layer4.1": 0.0001,
+    "fc": 0.001
+  },
+  "weight_decay": 0.0001,
+  "resize": [
+    512,
+    512
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 1.7015337944030762,
+        "accuracy": 0.273333340883255,
+        "images": 150,
+        "seconds": 14.33678290003445
+      },
+      "val": {
+        "loss": 1.4653030633926392,
+        "accuracy": 0.6000000238418579,
+        "images": 30,
+        "seconds": 2.492565100081265
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 1.0026395320892334,
+        "accuracy": 0.753333330154419,
+        "images": 150,
+        "seconds": 14.449149899999611
+      },
+      "val": {
+        "loss": 1.248434066772461,
+        "accuracy": 0.5333333611488342,
+        "images": 30,
+        "seconds": 2.480144100030884
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.6077452301979065,
+        "accuracy": 0.9399999976158142,
+        "images": 150,
+        "seconds": 14.076281599933282
+      },
+      "val": {
+        "loss": 1.0108580589294434,
+        "accuracy": 0.5666666626930237,
+        "images": 30,
+        "seconds": 2.4483717000111938
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "loss": 0.38549283146858215,
+        "accuracy": 0.9666666388511658,
+        "images": 150,
+        "seconds": 14.252644099993631
+      },
+      "val": {
+        "loss": 0.8274956941604614,
+        "accuracy": 0.699999988079071,
+        "images": 30,
+        "seconds": 2.4133162000216544
+      }
+    }
+  ],
+  "selected_epoch": 4,
+  "test": {
+    "loss": 0.7829822301864624,
+    "accuracy": 0.7450000047683716,
+    "images": 600,
+    "seconds": 49.69420679996256
+  },
+  "checkpoint_sha256": "d07d9285f8a34cddcc9936346a4da9fa3d36230862d202a1f0db2f13ce2e53d9",
+  "reloaded_input_shape": [
+    1,
+    3,
+    512,
+    512
+  ],
+  "reloaded_output_shape": [
+    1,
+    6
+  ]
+}

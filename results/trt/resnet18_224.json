@@ -1,0 +1,58 @@
+{
+  "resolution": 224,
+  "precision": "FP32",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch_tensorrt_version": "2.15.0+cu132",
+  "profile": {
+    "min": 1,
+    "opt": 8,
+    "max": 64
+  },
+  "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+  "engine_sha256": "391d58e8f38b43f9d3128400adb0ac68624c70ed12bf5c82596c59a8deb8e4ed",
+  "classes": 6,
+  "inference_verified": true,
+  "comparisons": [
+    {
+      "batch": 1,
+      "shape": [
+        1,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 2.3692846298217773e-06,
+      "mean_abs_error": 8.03731381893158e-07,
+      "argmax_agreement": 1.0
+    },
+    {
+      "batch": 8,
+      "shape": [
+        8,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 2.7120113372802734e-06,
+      "mean_abs_error": 9.541787449052208e-07,
+      "argmax_agreement": 1.0
+    },
+    {
+      "batch": 64,
+      "shape": [
+        64,
+        6
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "passed": true,
+      "max_abs_error": 6.198883056640625e-06,
+      "mean_abs_error": 1.1165296882609255e-06,
+      "argmax_agreement": 1.0
+    }
+  ],
+  "attempts": []
+}

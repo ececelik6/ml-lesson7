@@ -1,0 +1,51 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "logical_cpu_count": 12,
+  "python": "3.12.14",
+  "pytorch": "2.15.0+cpu",
+  "pytorch_cuda_build": null,
+  "pytorch_cuda_available": false,
+  "pytorch_gpu": null,
+  "ort_available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "packages": {
+    "torchvision": {
+      "version": "0.29.2+cpu",
+      "imported": true
+    },
+    "onnx": {
+      "version": "1.23.2",
+      "imported": true
+    },
+    "onnxruntime": {
+      "version": "1.32.0",
+      "imported": true
+    },
+    "torch_tensorrt": {
+      "imported": false,
+      "reason": "No module named 'torch_tensorrt'"
+    },
+    "tensorrt": {
+      "imported": false,
+      "reason": "No module named 'tensorrt'"
+    }
+  },
+  "cuda_toolkit_path": null,
+  "nvcc": null,
+  "nvidia_smi": {
+    "code": 0,
+    "output": "NVIDIA GeForce RTX 3050 Laptop GPU, 617.14, 4096"
+  },
+  "nvidia_smi_header": {
+    "code": 0,
+    "output": "Fri Dec  4 21:32:14 2026       \r\n+-----------------------------------------------------------------------------------------+\r\n| NVIDIA-SMI 617.14                 KMD Version: 617.14        CUDA UMD Version: 13.4     |\r\n+-----------------------------------------+------------------------+----------------------+\r\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n|                                         |                        |               MIG M. |\r\n|=========================================+========================+======================|\r\n|   0  NVIDIA GeForce RTX 3050 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |\r\n| N/A   51C    P8              3W /   75W |       0MiB /   4096MiB |      0%      Default |\r\n|                                         |                        |                  N/A |\r\n+-----------------------------------------+------------------------+----------------------+\r\n\r\n+-----------------------------------------------------------------------------------------+\r\n| Processes:                                                                              |\r\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n|        ID   ID                                                               Usage      |\r\n|=========================================================================================|\r\n|  No running processes found                                                             |\r\n+-----------------------------------------------------------------------------------------+"
+  },
+  "wsl": {
+    "code": 1,
+    "output": "Linux için Windows Alt Sistemi yüklü değil. 'wsl.exe --install' çalıştırarak yükleme işlemi abilirsiniz.\r\r\nDaha fazla bilgi için lütfen şu adresi ziyaret https://aka.ms/wslinstall"
+  }
+}

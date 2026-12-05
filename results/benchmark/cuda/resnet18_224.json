@@ -1,0 +1,1881 @@
+{
+  "warmups": 3,
+  "repeats": 20,
+  "seed": 42,
+  "threads": 4,
+  "timer": "perf_counter_with_device_sync",
+  "precision": "FP32",
+  "device": "cuda",
+  "transfer_timed": false,
+  "order": "resolution_then_batch_then_rotating_backend_per_repeat",
+  "trim": "floor(n*0.1)_sorted_samples_each_tail",
+  "source": "real_test_images_preprocessed_before_timing",
+  "images": [
+    "test/Генос/278440f74e6bff02cd68b53791caea3d.jpg",
+    "test/Гароу/524e92a0792620b5e8c6136a5ec51b12.jpg",
+    "test/Сайтама/dae5944a90f38e11f201f7680124d24a.jpg",
+    "test/Сайтама/848f18922b8f151504e0226936419a0a.jpg",
+    "test/Сайтама/63fc72e36f8106d56205a6f0517352b3.jpg",
+    "test/Генос/903b804f48f8e40aca0f2b32f943af88.jpg",
+    "test/Генос/15157f1f91e93f1f688b6794ab1aa7a6.jpg",
+    "test/Фубуки/a3ba1af60af63556b1b6eccef0f10d0e.jpg",
+    "test/Гароу/ee6a84dedee3f16bdbd234fbcc833a0d.jpg",
+    "test/Татсумаки/752079281d4d3d51d304e0fc5e129184.jpg",
+    "test/Гароу/75f73c69d663a8000695d67a3edc7dbf.jpg",
+    "test/Гароу/69b74e061718a163b16f1304f314db34.jpg",
+    "test/Гароу/f78bbc95d2a7898fcc2ee7c8031e101e.jpg",
+    "test/Сайтама/5521d2b26f6fa4ea2fad8b9ee986f7df.jpg",
+    "test/Сайтама/73c68adc40eb67b660453a380943dea8.jpg",
+    "test/Фубуки/303a0c921a9cd3d3ff9cbb1ff99905b6.jpg",
+    "test/Гароу/61a252b9bd10524f3d926ee8a94cf1fd.jpg",
+    "test/Фубуки/c18e529310c52ac815fe9b4b7a61e72c.jpg",
+    "test/Сайтама/14e825a9a003b4deedbc37a7518f98c2.jpg",
+    "test/Татсумаки/630935073205645ee05a9201333a0f27.jpg",
+    "test/Сайтама/57b417fc6ee8904587c7637abf02d971.jpg",
+    "test/Татсумаки/ac6c2fd7215d923e06faacc35a9fc600.jpg",
+    "test/Сайтама/ddd85e7e8dfd57a3375eaccea0efa964.jpg",
+    "test/Гароу/11e39109852587aa65bd87367ae7bd57.jpg",
+    "test/Генос/c20f7790f2ead599b46c1679178a50b3.jpg",
+    "test/Соник/796fe93166849600041d4de345a6a73b.jpg",
+    "test/Генос/b33eff537ecc78f5fb9577962d09ad45.jpg",
+    "test/Сайтама/533dd55a79de04ad16315e5d52968517.jpg",
+    "test/Соник/71fecb26848cd8aaf07439ddfc181f23.jpg",
+    "test/Гароу/f68d46bc40098c8260ebf89fc7762c11.jpg",
+    "test/Соник/ea60ed725e5dc1c9af8f644d8d185d35.jpg",
+    "test/Гароу/fe18c27bc18f1be52c07b7486e579941.jpg",
+    "test/Соник/b0732584faa5c708e3feab1adb9a3b58.jpg",
+    "test/Соник/856576e214f61293a429275572f0f302.jpg",
+    "test/Сайтама/b63dfb9fd64b8fbaa3b5d658d32414a6.jpg",
+    "test/Гароу/934065ded8d8b7e9068dc4fdb11f7aa5.jpg",
+    "test/Татсумаки/c5015fd2ee808b5e9bca51c23e318dee.jpg",
+    "test/Фубуки/860949f1ea040f5807cf33a0de392732.jpg",
+    "test/Генос/6489212110752017b7fbe745c6215dfc.jpg",
+    "test/Соник/e85a0f22cb3449f04389899a839a2c16.jpg",
+    "test/Гароу/dac1ab0487b904b43caa1bfa9f7e0436.jpg",
+    "test/Фубуки/af1c34bdaa2691a9fa3043d43f918d6a.jpg",
+    "test/Соник/001261d77f409870e9939b7e766d814c.jpg",
+    "test/Соник/b773655573738ceb4c05ef22126dd17d.jpg",
+    "test/Фубуки/e900b6a70f89cb922815e1e96017b9c1.jpg",
+    "test/Генос/fcf90cbed28f6fdd555c1768765c5ead.jpg",
+    "test/Гароу/cb40be387fecbf82dcf85877a9840a46.jpg",
+    "test/Гароу/94b5566e423301637210f55c9a88f95f.jpg",
+    "test/Сайтама/66b92866c693ad9b9c1808c43bf55ef6.jpg",
+    "test/Сайтама/fc5c200a0e97f5d91e83bd81a5068977.jpg",
+    "test/Гароу/dad1c2beaf94a57dd5c1ed422bd91c47.jpg",
+    "test/Генос/13cf7e1974945506b718b7fbfcd0f4fd.jpg",
+    "test/Татсумаки/b6a9846e2b09a048a76ac2b98da81b88.jpg",
+    "test/Соник/be48b35fdf341045e5ed4aa92d598171.jpg",
+    "test/Генос/c4e892ebcc0078e468e11fe35b0e71cd.jpg",
+    "test/Соник/d76e79667203103ccc2425da883f5169.jpg",
+    "test/Соник/abab7bf90d6af8adc634fbfed276a6da.jpg",
+    "test/Сайтама/426480ecb958e52428cf833cb4af2b14.jpg",
+    "test/Сайтама/bd6704745a56132c31ac1257bd82aa7a.jpg",
+    "test/Гароу/d33575327480092ff5e3b8aed9ef5c93.jpg",
+    "test/Генос/d7a3e8ce8ec7eba2178e88389eed3c51.jpg",
+    "test/Фубуки/81048115ed08b5bc61525dc45f93f00a.jpg",
+    "test/Генос/c60f018b0eeb39cad55637da407012bc.jpg",
+    "test/Татсумаки/cb21280dfe3c6e692ca96552ab71d651.jpg"
+  ],
+  "fp32_ceiling": {
+    "fp32_lanes": 2048,
+    "max_sm_mhz": 2100,
+    "flops_per_fma": 2,
+    "tflops_per_second": 8.6016,
+    "source": "https://www.nvidia.com/en-gb/geforce/laptops/30-series/"
+  },
+  "gpu_monitor": "nvidia-smi, устройство 0, пауза 250 мс, отдельное окно инференса",
+  "rows": [
+    {
+      "resolution": 224,
+      "batch": 1,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "2f557962847bdf2c6a8abfe3c5e7dc239f00e43d04aa0a6f207b491d8b5112cf",
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          1,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 7.950168750539888,
+      "std_ms": 4.127096126157709,
+      "image_ms": 7.950168750539888,
+      "fps": 125.7834935808238,
+      "status": "ok",
+      "raw_ms": [
+        15.220100001897663,
+        15.246299997670576,
+        13.913100003264844,
+        13.704400000278838,
+        13.829499992425554,
+        13.569699993240647,
+        13.794500002404675,
+        7.758499996270984,
+        2.40240000130143,
+        5.395100000896491,
+        4.437499999767169,
+        6.599400003324263,
+        4.201700008707121,
+        2.993699992657639,
+        6.838300003437325,
+        3.527700013364665,
+        5.754999991040677,
+        3.1493999995291233,
+        3.528000001097098,
+        7.200899999588728
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66228.1842229,
+          "utilization_percent": 96,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66228.4918494,
+          "utilization_percent": 42,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66228.8021194,
+          "utilization_percent": 52,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66229.1283334,
+          "utilization_percent": 52,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 60.5,
+      "tflops_per_second": 0.4562329361566929,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.05304047341851434
+    },
+    {
+      "resolution": 224,
+      "batch": 1,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "2f557962847bdf2c6a8abfe3c5e7dc239f00e43d04aa0a6f207b491d8b5112cf",
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          1,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 1.7881393432617188e-06,
+        "mean_abs_error": 7.723768362666306e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 6.919149999703222,
+      "std_ms": 5.2388616551895355,
+      "image_ms": 6.919149999703222,
+      "fps": 144.52642304949194,
+      "status": "ok",
+      "raw_ms": [
+        14.986000009230338,
+        15.03470000170637,
+        13.526700000511482,
+        13.750300000538118,
+        13.80030000291299,
+        13.772000005701557,
+        13.490500001353212,
+        13.680699994438328,
+        2.4292000016430393,
+        2.880400003050454,
+        2.477499991073273,
+        2.941300001111813,
+        2.983500002301298,
+        2.4430999910691753,
+        2.4138999870046973,
+        3.3544000034453347,
+        3.5266000049887225,
+        2.434699999867007,
+        2.378999997745268,
+        3.215199991245754
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66229.4493918,
+          "utilization_percent": 57,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66229.7692449,
+          "utilization_percent": 57,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66230.0776549,
+          "utilization_percent": 79,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66230.3904475,
+          "utilization_percent": 82,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 68.75,
+      "tflops_per_second": 0.5242159560286416,
+      "speedup_vs_pytorch": 1.1490094521553786,
+      "fraction_of_fp32_ceiling": 0.060944005304669084
+    },
+    {
+      "resolution": 224,
+      "batch": 1,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "2f557962847bdf2c6a8abfe3c5e7dc239f00e43d04aa0a6f207b491d8b5112cf",
+      "input_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          1,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 1.7583370208740234e-06,
+        "mean_abs_error": 9.586414080331451e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 5.193406248508836,
+      "std_ms": 3.022554091769819,
+      "image_ms": 5.193406248508836,
+      "fps": 192.55185366774,
+      "status": "ok",
+      "raw_ms": [
+        12.1682999888435,
+        11.985600009211339,
+        11.155400003190152,
+        8.462899990263395,
+        8.576799998991191,
+        8.470099986880086,
+        8.86599998921156,
+        8.585600007791072,
+        2.946299995528534,
+        2.8673000051639974,
+        2.9334999999264255,
+        2.855200000340119,
+        2.816699998220429,
+        2.837699998053722,
+        2.8117000038037077,
+        2.9334999999264255,
+        2.8919000033056363,
+        2.762200005236082,
+        3.0838999955449253,
+        2.8101999923819676
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66230.6998042,
+          "utilization_percent": 82,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66231.0115545,
+          "utilization_percent": 87,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66231.3198915,
+          "utilization_percent": 89,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66231.631212,
+          "utilization_percent": 89,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 86.75,
+      "tflops_per_second": 0.6984103800933047,
+      "speedup_vs_pytorch": 1.530819729887796,
+      "fraction_of_fp32_ceiling": 0.08119540319165094
+    },
+    {
+      "resolution": 224,
+      "batch": 2,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "9fc45e71a19827ed8994216b554c46c1df94833db6d83624b2ec5ed4ad7537b6",
+      "input_shape": [
+        2,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          2,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 5.404049999924609,
+      "std_ms": 1.1765529525721485,
+      "image_ms": 2.7020249999623047,
+      "fps": 370.0928007749561,
+      "status": "ok",
+      "raw_ms": [
+        6.476499998825602,
+        6.22280000243336,
+        3.37289999879431,
+        6.386499997461215,
+        3.4860000014305115,
+        7.215899997390807,
+        5.989499986753799,
+        5.963499992503785,
+        6.1412999930325896,
+        3.7773000076413155,
+        7.154999999329448,
+        6.287600001087412,
+        6.7448000045260414,
+        5.94130001263693,
+        5.93010000011418,
+        3.4364000021014363,
+        4.521299997577444,
+        3.3989999938057736,
+        5.738699997891672,
+        3.421200002776459
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66232.2572619,
+          "utilization_percent": 81,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66232.5824241,
+          "utilization_percent": 65,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66232.8927721,
+          "utilization_percent": 66,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66233.2039973,
+          "utilization_percent": 66,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 69.5,
+      "tflops_per_second": 1.3423742682064754,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.15606099658278408
+    },
+    {
+      "resolution": 224,
+      "batch": 2,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "9fc45e71a19827ed8994216b554c46c1df94833db6d83624b2ec5ed4ad7537b6",
+      "input_shape": [
+        2,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          2,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 1.1747082453439361e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 3.5623937519631,
+      "std_ms": 0.045988767259333325,
+      "image_ms": 1.78119687598155,
+      "fps": 561.4202525753577,
+      "status": "ok",
+      "raw_ms": [
+        3.674999999930151,
+        3.4336999960942194,
+        3.56620000093244,
+        3.6007000016979873,
+        3.650200000265613,
+        3.5321000032126904,
+        3.608600003644824,
+        3.7262999976519495,
+        3.5476000048220158,
+        3.5499000077834353,
+        3.523999999742955,
+        3.6010000039823353,
+        3.6038999969605356,
+        3.4798999986378476,
+        3.512000010232441,
+        3.565599996363744,
+        3.4373000089544803,
+        3.603399993153289,
+        3.564900005585514,
+        3.488300004391931
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66233.5178941,
+          "utilization_percent": 79,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66233.8292711,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66234.1414233,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66234.4542782,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 88,
+      "tflops_per_second": 2.0363435849848024,
+      "speedup_vs_pytorch": 1.5169715579437681,
+      "fraction_of_fp32_ceiling": 0.236740093120443
+    },
+    {
+      "resolution": 224,
+      "batch": 2,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "9fc45e71a19827ed8994216b554c46c1df94833db6d83624b2ec5ed4ad7537b6",
+      "input_shape": [
+        2,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          2,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 1.157323481493222e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 3.3357437496306375,
+      "std_ms": 0.03681319114754993,
+      "image_ms": 1.6678718748153187,
+      "fps": 599.566438585535,
+      "status": "ok",
+      "raw_ms": [
+        3.391099991858937,
+        3.329600003780797,
+        3.347399993799627,
+        3.3534999965922907,
+        3.2224000024143606,
+        3.378499997779727,
+        3.3922000002348796,
+        3.289600004791282,
+        3.301200005807914,
+        3.3559000003151596,
+        3.290499997092411,
+        3.3322999952360988,
+        3.341500007081777,
+        3.2744000054663047,
+        3.3618000015849248,
+        3.2489000004716218,
+        3.5351999977137893,
+        3.381200003786944,
+        3.3639999892329797,
+        3.279399999883026
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66234.7688782,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66235.0784391,
+          "utilization_percent": 88,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66235.3866464,
+          "utilization_percent": 88,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66235.7143256,
+          "utilization_percent": 88,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 88.75,
+      "tflops_per_second": 2.174704716093151,
+      "speedup_vs_pytorch": 1.6200435061964795,
+      "fraction_of_fp32_ceiling": 0.25282560408449023
+    },
+    {
+      "resolution": 224,
+      "batch": 4,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "edd45283a109ab7c7996eb42e60927427d1e4ad38de17f3f7fe2c5e2d3126e3e",
+      "input_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          4,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 6.096324999816716,
+      "std_ms": 0.3126954869588722,
+      "image_ms": 1.524081249954179,
+      "fps": 656.1329981784532,
+      "status": "ok",
+      "raw_ms": [
+        6.620000000111759,
+        5.814299991470762,
+        6.389700007275678,
+        6.083799991756678,
+        7.160900000599213,
+        7.0146000070963055,
+        6.1547999939648435,
+        5.7527000026311725,
+        5.847599997650832,
+        6.414799994672649,
+        5.856700008735061,
+        5.7880999956978485,
+        5.874800001038238,
+        6.107499997597188,
+        5.834099996718578,
+        6.853800005046651,
+        5.841400008648634,
+        5.819099998916499,
+        5.851099995197728,
+        6.177700008265674
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66236.3393963,
+          "utilization_percent": 92,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66236.6488914,
+          "utilization_percent": 92,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66236.958166,
+          "utilization_percent": 93,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66237.2686484,
+          "utilization_percent": 93,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 92.5,
+      "tflops_per_second": 2.3798789153196713,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.27667863133831744
+    },
+    {
+      "resolution": 224,
+      "batch": 4,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "edd45283a109ab7c7996eb42e60927427d1e4ad38de17f3f7fe2c5e2d3126e3e",
+      "input_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          4,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 1.1535981911947601e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 5.9020437502113055,
+      "std_ms": 0.02936988192416207,
+      "image_ms": 1.4755109375528264,
+      "fps": 677.7313366843124,
+      "status": "ok",
+      "raw_ms": [
+        5.807500012451783,
+        5.860199991730042,
+        5.929200007813051,
+        5.92490000417456,
+        5.92639998649247,
+        5.892700006370433,
+        5.916699999943376,
+        5.848100001458079,
+        5.845899999258108,
+        5.88120000611525,
+        5.951099999947473,
+        5.917999995290302,
+        5.917799993767403,
+        5.832100010593422,
+        5.901500000618398,
+        5.89600000239443,
+        5.978899993351661,
+        5.923200005781837,
+        5.951500002993271,
+        5.899800002225675
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66237.5788547,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66237.90634,
+          "utilization_percent": 94,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66238.2187133,
+          "utilization_percent": 94,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66238.5443361,
+          "utilization_percent": 94,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 93.25,
+      "tflops_per_second": 2.458218871637569,
+      "speedup_vs_pytorch": 1.0329176227469432,
+      "fraction_of_fp32_ceiling": 0.2857862341468528
+    },
+    {
+      "resolution": 224,
+      "batch": 4,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "edd45283a109ab7c7996eb42e60927427d1e4ad38de17f3f7fe2c5e2d3126e3e",
+      "input_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          4,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 1.0300427675247192e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 4.496412499975122,
+      "std_ms": 0.029433353797192963,
+      "image_ms": 1.1241031249937805,
+      "fps": 889.598096264996,
+      "status": "ok",
+      "raw_ms": [
+        4.494699998758733,
+        4.495100001804531,
+        4.513699997914955,
+        4.414700000779703,
+        4.550400000880472,
+        4.524400006630458,
+        4.456199996639043,
+        4.422800004249439,
+        4.60410000232514,
+        4.472299988265149,
+        4.515300010098144,
+        4.503200005274266,
+        4.499500006204471,
+        4.414199996972457,
+        4.537599990726449,
+        4.4639999978244305,
+        4.535999993095174,
+        4.5147999917389825,
+        4.503300006035715,
+        4.489700004342012
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66238.8510743,
+          "utilization_percent": 94,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66239.1687511,
+          "utilization_percent": 94,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66239.479572,
+          "utilization_percent": 91,
+          "memory_mib": 727
+        },
+        {
+          "monotonic": 66239.7891402,
+          "utilization_percent": 92,
+          "memory_mib": 727
+        }
+      ],
+      "gpu_utilization_mean_percent": 92.75,
+      "tflops_per_second": 3.2266869038550787,
+      "speedup_vs_pytorch": 1.355819778512413,
+      "fraction_of_fp32_ceiling": 0.3751263606602352
+    },
+    {
+      "resolution": 224,
+      "batch": 8,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "ba12b8942e712ba1ebbb2c251e7bdd3c109e619d3d5382aec287326248f71dec",
+      "input_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          8,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 10.865199999898323,
+      "std_ms": 0.02665611778800805,
+      "image_ms": 1.3581499999872904,
+      "fps": 736.2956963585451,
+      "status": "ok",
+      "raw_ms": [
+        10.942900000372902,
+        10.867299992241897,
+        10.95720000739675,
+        10.872200000449084,
+        10.866399999940768,
+        10.821300005773082,
+        10.871599995880388,
+        10.826199999428354,
+        10.869200006709434,
+        10.874400002649054,
+        10.852399995201267,
+        10.825800010934472,
+        10.843000010936521,
+        10.920599990640767,
+        10.881199996219948,
+        10.881400012294762,
+        10.913399994024076,
+        10.848099991562776,
+        10.829999999259599,
+        10.823500007973053
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66241.0557267,
+          "utilization_percent": 96,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66241.3760647,
+          "utilization_percent": 97,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66241.691982,
+          "utilization_percent": 97,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66242.0020014,
+          "utilization_percent": 98,
+          "memory_mib": 753
+        }
+      ],
+      "gpu_utilization_mean_percent": 97,
+      "tflops_per_second": 2.6706393491395963,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.31048169516596874
+    },
+    {
+      "resolution": 224,
+      "batch": 8,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "ba12b8942e712ba1ebbb2c251e7bdd3c109e619d3d5382aec287326248f71dec",
+      "input_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          8,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 9.957390147974365e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 10.883550000471587,
+      "std_ms": 0.03117804016185379,
+      "image_ms": 1.3604437500589484,
+      "fps": 735.054279132577,
+      "status": "ok",
+      "raw_ms": [
+        10.93360000231769,
+        10.900799999944866,
+        10.89059999503661,
+        10.838099988177419,
+        10.848299993085675,
+        10.845199998584576,
+        10.969099996145815,
+        10.845199998584576,
+        10.877099994104356,
+        10.883900002227165,
+        10.917699997662567,
+        10.88690001051873,
+        10.821500007295981,
+        11.04900000791531,
+        10.895400002482347,
+        10.94980000925716,
+        10.794999994686805,
+        10.857500004931353,
+        10.88680000975728,
+        10.879900000873022
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66242.3137023,
+          "utilization_percent": 97,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66242.6248974,
+          "utilization_percent": 97,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66242.9363948,
+          "utilization_percent": 96,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66243.2492999,
+          "utilization_percent": 96,
+          "memory_mib": 753
+        }
+      ],
+      "gpu_utilization_mean_percent": 96.5,
+      "tflops_per_second": 2.666136568926746,
+      "speedup_vs_pytorch": 0.9983139691945672,
+      "fraction_of_fp32_ceiling": 0.3099582134633959
+    },
+    {
+      "resolution": 224,
+      "batch": 8,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "ba12b8942e712ba1ebbb2c251e7bdd3c109e619d3d5382aec287326248f71dec",
+      "input_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          8,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mean_abs_error": 9.135498544310394e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 6.8202749998818035,
+      "std_ms": 0.058555843951709596,
+      "image_ms": 0.8525343749852254,
+      "fps": 1172.973230571882,
+      "status": "ok",
+      "raw_ms": [
+        6.874099999549799,
+        6.862800000817515,
+        6.922200002009049,
+        6.78650000190828,
+        6.799399998271838,
+        6.771800006390549,
+        6.944699998712167,
+        6.742400000803173,
+        6.797699999879114,
+        6.87689999176655,
+        6.816000008257106,
+        6.7586999939521775,
+        6.73980001010932,
+        6.739899996318854,
+        6.8032999988645315,
+        6.943999993382022,
+        6.693999996059574,
+        6.925399997271597,
+        6.870700002764352,
+        6.776599999284372
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66243.5600054,
+          "utilization_percent": 97,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66243.8699958,
+          "utilization_percent": 94,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66244.180549,
+          "utilization_percent": 94,
+          "memory_mib": 753
+        },
+        {
+          "monotonic": 66244.4907609,
+          "utilization_percent": 94,
+          "memory_mib": 753
+        }
+      ],
+      "gpu_utilization_mean_percent": 94.75,
+      "tflops_per_second": 4.254525023771457,
+      "speedup_vs_pytorch": 1.5930735930862931,
+      "fraction_of_fp32_ceiling": 0.49462018970557303
+    },
+    {
+      "resolution": 224,
+      "batch": 16,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "27c4881ad4745b2c814ee2ab782bdca26b5191d5cee1802a1214c51a0fd0a733",
+      "input_shape": [
+        16,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          16,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 19.010506252016057,
+      "std_ms": 0.09427633553455003,
+      "image_ms": 1.1881566407510036,
+      "fps": 841.639869443414,
+      "status": "ok",
+      "raw_ms": [
+        19.01190000353381,
+        18.974899998283945,
+        18.864699988625944,
+        18.989699994563125,
+        18.9259999897331,
+        18.867199993110262,
+        18.949999997857958,
+        18.975200000568293,
+        18.900499999290332,
+        18.915400010882877,
+        18.961099995067343,
+        18.899700007750653,
+        19.2152000090573,
+        19.165400008205324,
+        19.229999990784563,
+        19.34070000424981,
+        19.129100008285604,
+        18.980299995746464,
+        19.081100006587803,
+        19.092600006842986
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66246.0668187,
+          "utilization_percent": 97,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66246.3813904,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66246.6878311,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66247.0021595,
+          "utilization_percent": 99,
+          "memory_mib": 853
+        }
+      ],
+      "gpu_utilization_mean_percent": 98,
+      "tflops_per_second": 3.052736236618923,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.35490330131823417
+    },
+    {
+      "resolution": 224,
+      "batch": 16,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "27c4881ad4745b2c814ee2ab782bdca26b5191d5cee1802a1214c51a0fd0a733",
+      "input_shape": [
+        16,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          16,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 4.291534423828125e-06,
+        "mean_abs_error": 1.0213503855993622e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 18.865512501179182,
+      "std_ms": 0.10572679359385782,
+      "image_ms": 1.179094531323699,
+      "fps": 848.1084200071388,
+      "status": "ok",
+      "raw_ms": [
+        19.059600002947263,
+        18.80219999293331,
+        18.816800002241507,
+        18.801999991410412,
+        18.783899999107234,
+        18.80879999953322,
+        18.833699999959208,
+        18.80390000587795,
+        18.803899991326034,
+        18.76530000299681,
+        18.82100000511855,
+        18.7218000064604,
+        18.796100004692562,
+        19.33770001051016,
+        19.30849999189377,
+        19.061900005908683,
+        19.107999993138947,
+        18.783000006806105,
+        18.861900010961108,
+        18.901500006904826
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66247.3148171,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66247.6286214,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66247.9557284,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66248.2696457,
+          "utilization_percent": 98,
+          "memory_mib": 853
+        }
+      ],
+      "gpu_utilization_mean_percent": 98,
+      "tflops_per_second": 3.076198502869859,
+      "speedup_vs_pytorch": 1.0076856513083232,
+      "fraction_of_fp32_ceiling": 0.3576309643403389
+    },
+    {
+      "resolution": 224,
+      "batch": 16,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "27c4881ad4745b2c814ee2ab782bdca26b5191d5cee1802a1214c51a0fd0a733",
+      "input_shape": [
+        16,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          16,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.4570693969726562e-06,
+        "mean_abs_error": 9.774230420589447e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 12.996950000342622,
+      "std_ms": 0.06083059203640199,
+      "image_ms": 0.8123093750214139,
+      "fps": 1231.0580558960535,
+      "status": "ok",
+      "raw_ms": [
+        13.057699994533323,
+        12.946600007126108,
+        12.937200008309446,
+        12.99660000950098,
+        12.866700009908527,
+        12.937699997564778,
+        12.944399990374222,
+        13.016899989452213,
+        13.1239999900572,
+        12.946700007887557,
+        12.952700009918772,
+        13.012800001888536,
+        12.98700000916142,
+        13.112000000546686,
+        13.06779999868013,
+        13.2826000044588,
+        13.247700000647455,
+        12.88110000314191,
+        12.94919999781996,
+        12.96189999266062
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66248.5837055,
+          "utilization_percent": 99,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66248.8980353,
+          "utilization_percent": 97,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66249.2085786,
+          "utilization_percent": 97,
+          "memory_mib": 853
+        },
+        {
+          "monotonic": 66249.5204354,
+          "utilization_percent": 97,
+          "memory_mib": 853
+        }
+      ],
+      "gpu_utilization_mean_percent": 97.5,
+      "tflops_per_second": 4.465206168406444,
+      "speedup_vs_pytorch": 1.4626898042629162,
+      "fraction_of_fp32_ceiling": 0.5191134403374307
+    },
+    {
+      "resolution": 224,
+      "batch": 32,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "8c87e90d71ec3c07bd9fbe0e7874c2185e5074d1ff35a07153925039bcacf9bf",
+      "input_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          32,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 36.18585625099513,
+      "std_ms": 0.16139366184183146,
+      "image_ms": 1.1308080078435978,
+      "fps": 884.323415702509,
+      "status": "ok",
+      "raw_ms": [
+        36.31650000170339,
+        35.92429999844171,
+        36.03460000886116,
+        35.97250000166241,
+        35.996099992189556,
+        36.394700000528246,
+        36.25429999374319,
+        36.2948999973014,
+        36.4590999961365,
+        36.244700007955544,
+        35.8806000003824,
+        36.06489999219775,
+        36.075500000151806,
+        36.1269999993965,
+        36.45340001094155,
+        36.247299998649396,
+        36.02369999862276,
+        36.53440000198316,
+        36.45420000248123,
+        36.019400009536184
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66252.029427,
+          "utilization_percent": 98,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66252.3335745,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66252.6473088,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66252.9561168,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        }
+      ],
+      "gpu_utilization_mean_percent": 98.75,
+      "tflops_per_second": 3.207554957907292,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.3729021295930167
+    },
+    {
+      "resolution": 224,
+      "batch": 32,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "8c87e90d71ec3c07bd9fbe0e7874c2185e5074d1ff35a07153925039bcacf9bf",
+      "input_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          32,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.814697265625e-06,
+        "mean_abs_error": 9.787812587092048e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 35.86186875054409,
+      "std_ms": 0.13086797477021164,
+      "image_ms": 1.1206833984545028,
+      "fps": 892.3126740157539,
+      "status": "ok",
+      "raw_ms": [
+        35.740099992835894,
+        35.72500000882428,
+        35.75729999283794,
+        35.73490001144819,
+        35.72930001246277,
+        36.14199999719858,
+        35.82079999614507,
+        36.523000002489425,
+        36.128799998550676,
+        35.799799996311776,
+        35.700699998415075,
+        35.807599997497164,
+        35.82499999902211,
+        35.731700001633726,
+        36.05039999820292,
+        35.88740000850521,
+        35.86580000410322,
+        36.30070001236163,
+        35.90469999471679,
+        35.864300007233396
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66253.2688759,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66253.5823362,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66253.8936745,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66254.2079081,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        }
+      ],
+      "gpu_utilization_mean_percent": 99,
+      "tflops_per_second": 3.236533027081558,
+      "speedup_vs_pytorch": 1.0090343172773484,
+      "fraction_of_fp32_ceiling": 0.37627104574515885
+    },
+    {
+      "resolution": 224,
+      "batch": 32,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "8c87e90d71ec3c07bd9fbe0e7874c2185e5074d1ff35a07153925039bcacf9bf",
+      "input_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          32,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 3.5762786865234375e-06,
+        "mean_abs_error": 8.997934060062107e-07,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 25.416843752282148,
+      "std_ms": 0.09832173659436472,
+      "image_ms": 0.7942763672588171,
+      "fps": 1259.0076215551649,
+      "status": "ok",
+      "raw_ms": [
+        25.446900006500073,
+        25.45770000142511,
+        25.387000001501292,
+        25.327700001071207,
+        25.03889999934472,
+        25.577200009138323,
+        25.517699992633425,
+        25.672200004919432,
+        25.416500007850118,
+        25.2522999944631,
+        25.453599999309517,
+        25.39039999828674,
+        25.237300011212938,
+        25.016300001880154,
+        25.284999996074475,
+        25.427300002775155,
+        25.739100005012006,
+        25.562599999830127,
+        25.501300013274886,
+        25.42900000116788
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66254.527962,
+          "utilization_percent": 99,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66254.8341809,
+          "utilization_percent": 98,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66255.1464134,
+          "utilization_percent": 98,
+          "memory_mib": 1177
+        },
+        {
+          "monotonic": 66255.4586326,
+          "utilization_percent": 98,
+          "memory_mib": 1177
+        }
+      ],
+      "gpu_utilization_mean_percent": 98.25,
+      "tflops_per_second": 4.566582843850483,
+      "speedup_vs_pytorch": 1.4236959003907024,
+      "fraction_of_fp32_ceiling": 0.5308992331485403
+    },
+    {
+      "resolution": 224,
+      "batch": 64,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "856707c2ebb72dbf4f2dcd4c679006001371c2176549a53b494a91a98eca6196",
+      "input_shape": [
+        64,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "pytorch",
+      "parity": {
+        "shape": [
+          64,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 0.0,
+        "mean_abs_error": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 67.65308750073018,
+      "std_ms": 0.29517889726958363,
+      "image_ms": 1.057079492198909,
+      "fps": 946.0026491667397,
+      "status": "ok",
+      "raw_ms": [
+        67.46940000448376,
+        67.72099999943748,
+        67.79390000156127,
+        67.77149999106769,
+        67.86459998693317,
+        67.93400000606198,
+        67.11320001340937,
+        67.85240001045167,
+        68.16300000355113,
+        67.10149999707937,
+        67.73599999723956,
+        67.69799999892712,
+        67.07080001069698,
+        68.14819999272004,
+        67.76630000967998,
+        66.9977000070503,
+        68.0413999943994,
+        67.59959999180865,
+        67.0832000032533,
+        67.90340000588913
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66260.1512275,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66260.4646741,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66260.7881053,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66261.1013714,
+          "utilization_percent": 99,
+          "memory_mib": 2337
+        }
+      ],
+      "gpu_utilization_mean_percent": 99.75,
+      "tflops_per_second": 3.4312734839410624,
+      "speedup_vs_pytorch": 1.0,
+      "fraction_of_fp32_ceiling": 0.3989110728168088
+    },
+    {
+      "resolution": 224,
+      "batch": 64,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "856707c2ebb72dbf4f2dcd4c679006001371c2176549a53b494a91a98eca6196",
+      "input_shape": [
+        64,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "onnxruntime",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "parity": {
+        "shape": [
+          64,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 5.4836273193359375e-06,
+        "mean_abs_error": 1.2161617632955313e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 66.98758124912274,
+      "std_ms": 0.29543330411662305,
+      "image_ms": 1.0466809570175428,
+      "fps": 955.4009684569427,
+      "status": "ok",
+      "raw_ms": [
+        66.6963000112446,
+        67.01959999918472,
+        67.39859998924658,
+        66.83890000567771,
+        67.16099999903236,
+        66.59819999185856,
+        66.86330000229646,
+        67.51280000025872,
+        66.82030000956729,
+        66.93069999164436,
+        67.43039999855682,
+        66.71129999449477,
+        66.58210000023246,
+        67.97479999659117,
+        66.78300000203308,
+        66.78649999957997,
+        67.46479999856092,
+        66.62229998619296,
+        66.76149999839254,
+        67.87920001079328
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66261.4138185,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66261.7249637,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66262.0375938,
+          "utilization_percent": 99,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66262.347609,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        }
+      ],
+      "gpu_utilization_mean_percent": 99.75,
+      "tflops_per_second": 3.4653623988108992,
+      "speedup_vs_pytorch": 1.009934770582811,
+      "fraction_of_fp32_ceiling": 0.4028741628081868
+    },
+    {
+      "resolution": 224,
+      "batch": 64,
+      "device": "cuda",
+      "precision": "FP32",
+      "input_sha256": "856707c2ebb72dbf4f2dcd4c679006001371c2176549a53b494a91a98eca6196",
+      "input_shape": [
+        64,
+        3,
+        224,
+        224
+      ],
+      "macs_per_image": 1813564416,
+      "flops_per_image": 3627128832,
+      "checkpoint_sha256": "1dd1daa29edab3e0c4b298948064756d5ca5a094f97752e5ca8662f443ad691d",
+      "backend": "torch_tensorrt",
+      "parity": {
+        "shape": [
+          64,
+          6
+        ],
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs_error": 4.887580871582031e-06,
+        "mean_abs_error": 1.0803147461047047e-06,
+        "argmax_agreement": 1.0
+      },
+      "trim_each_tail": 2,
+      "kept_count": 16,
+      "batch_ms": 48.97953124873311,
+      "std_ms": 0.25699124397572937,
+      "image_ms": 0.7653051757614548,
+      "fps": 1306.6682830219083,
+      "status": "ok",
+      "raw_ms": [
+        49.30239998793695,
+        49.150699996971525,
+        48.43120000441559,
+        49.45140000199899,
+        48.44450000382494,
+        48.72950000572018,
+        48.30439999932423,
+        48.98490000050515,
+        49.034600000595674,
+        49.40530000021681,
+        49.178199988091365,
+        48.93920000176877,
+        48.53230000298936,
+        49.26379999960773,
+        48.9361999934772,
+        49.000500002875924,
+        48.73359999328386,
+        49.37049999716692,
+        49.152899999171495,
+        48.91870000574272
+      ],
+      "gpu_samples": [
+        {
+          "monotonic": 66262.6613248,
+          "utilization_percent": 100,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66262.9722725,
+          "utilization_percent": 99,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66263.2827985,
+          "utilization_percent": 99,
+          "memory_mib": 2337
+        },
+        {
+          "monotonic": 66263.5957699,
+          "utilization_percent": 99,
+          "memory_mib": 2337
+        }
+      ],
+      "gpu_utilization_mean_percent": 99.25,
+      "tflops_per_second": 4.7394542032087,
+      "speedup_vs_pytorch": 1.3812522450892193,
+      "fraction_of_fp32_ceiling": 0.5509968149191662
+    }
+  ]
+}
